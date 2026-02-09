@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Cliente</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        input, button, textarea { margin: 5px 0; width: 300px; }
+    </style>
+</head>
+<body>
+    <h1>Painel do Cliente</h1>
+
+    <h2>Nome do Estabelecimento</h2>
+    <input id="nome" />
+    <button onclick="salvarNome()">Salvar Nome</button>
+
+    <h2>Cardápio</h2>
+    <textarea id="cardapio" rows="10"></textarea><br/>
+    <button onclick="salvarCardapio()">Salvar Cardápio</button>
+
+    <h2>Pedidos Recebidos</h2>
+    <ul id="pedidos"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+2026/02/09-18:49:46.608 2159 Reusing MANIFEST /home/kauankuk/bot-pizzaria/clients/cliente1/admin/.wwebjs_auth/session-client-admin/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/09-18:49:46.608 2159 Recovering log #4
+2026/02/09-18:49:46.695 2159 Reusing old log /home/kauankuk/bot-pizzaria/clients/cliente1/admin/.wwebjs_auth/session-client-admin/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000004.log 
+2026/02/09-18:49:49.274 2155 Level-0 table #8: started
+2026/02/09-18:49:49.306 2155 Level-0 table #8: 1158910 bytes OK
+2026/02/09-18:49:49.311 2155 Delete type=0 #4
+2026/02/09-18:49:49.450 2159 Compacting 1@1 + 1@2 files
+2026/02/09-18:49:49.485 2159 Generated table #9@1: 22597 keys, 837740 bytes
+2026/02/09-18:49:49.485 2159 Compacted 1@1 + 1@2 files => 837740 bytes
+2026/02/09-18:49:49.488 2159 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/09-18:49:49.488 2159 Delete type=2 #5
+2026/02/09-18:49:49.489 2159 Delete type=2 #8
